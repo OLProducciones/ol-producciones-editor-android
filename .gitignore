@@ -1,0 +1,35 @@
+# Llaves de firma y secretos: nunca se suben
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.pfx
+keys/
+*-keys/
+password.txt
+keystore.properties
+local.properties
+.env
+.env.*
+secrets*
+
+# Compilacion
+build/
+out/
+bin/
+gen/
+.gradle/
+.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Editor y sistema
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

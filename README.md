@@ -7,9 +7,9 @@
 Creado por Osvaldo Luis Ortiz Martínez.
 
 ## Estado / Status
-Versión 3.0 (oficial). La app busca sola las actualizaciones en GitHub al abrirla y avisa cuando hay una versión nueva, que se descarga e instala con un toque. Probada por el autor en su teléfono. La accesibilidad con lectores de pantalla se cuidó en el diseño (etiquetas habladas, anuncios y voz propia de la app), pero no se verificó con TalkBack en una amplia variedad de dispositivos: si encuentras un problema, repórtalo. El procesamiento de audio se verificó además en JVM con señales sintéticas.
+Versión 3.1 (oficial). La app busca sola las actualizaciones en GitHub al abrirla y avisa cuando hay una versión nueva, que se descarga e instala con un toque. Probada por el autor en su teléfono. La accesibilidad con lectores de pantalla se cuidó en el diseño (etiquetas habladas, anuncios y voz propia de la app), pero no se verificó con TalkBack en una amplia variedad de dispositivos: si encuentras un problema, repórtalo. El procesamiento de audio se verificó además en JVM con señales sintéticas.
 
-Version 3.0 (official). The app checks GitHub for updates when opened and offers to download and install a new version with one tap. Tested by the author on his phone. Screen-reader accessibility was designed in (spoken labels, announcements and the app's own voice) but not verified with TalkBack across a wide range of devices: please report any issue. Audio processing was also checked on the JVM with synthetic signals.
+Version 3.1 (official). The app checks GitHub for updates when opened and offers to download and install a new version with one tap. Tested by the author on his phone. Screen-reader accessibility was designed in (spoken labels, announcements and the app's own voice) but not verified with TalkBack across a wide range of devices: please report any issue. Audio processing was also checked on the JVM with synthetic signals.
 
 ## Requisitos / Requirements
 Android 10 a 16 (minSdk 29, targetSdk 34). Java 8, sin Gradle, sin AndroidX. Solo una dependencia externa: [jump3r](https://codeberg.org/sciss/jump3r) (puerto de LAME a Java, LGPL 2.1 o posterior), que **no** se incluye aquí; descárgala y pasa su ruta a `build.sh`. `stub/` contiene una clase mínima `javax.sound.sampled.AudioFormat` que jump3r necesita y Android no trae.
@@ -22,4 +22,6 @@ export KEYSTORE=mi.jks KS_ALIAS=alias KS_PASS=clave   # tu propia llave / your o
 ```
 
 ## Licencia / License
-MIT. Al repartir un APK hay que respetar además la LGPL 2.1+ de jump3r. / MIT. Distributing an APK must also respect jump3r's LGPL 2.1+.
+Licencia cerrada (código cerrado). Los términos completos están en el archivo `LICENSE` de este repositorio y en `assets/LICENCIA.txt` dentro de la app (también visibles en su pantalla "Acerca de"). En resumen: uso gratuito, personal y no comercial; no se permite vender, modificar, descompilar ni crear obras derivadas. Al compilar hay que respetar además la LGPL 2.1+ de jump3r.
+
+Closed (proprietary) license. Full terms in the `LICENSE` file of this repository and in `assets/LICENCIA.txt` inside the app (also shown on its "About" screen). In short: free, personal, non-commercial use; no selling, modifying, decompiling or derivative works. Building must also respect jump3r's LGPL 2.1+.
